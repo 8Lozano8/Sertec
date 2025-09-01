@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Serteccomp</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="css/main.css" />
+    </head>
+    <body>
+        <!-- Navegacion Movil -->
+        <header
+            class="flex justify-between items-center p-4 gap-4 md:p-8 lg:hidden relative shadow-lg z-50"
+        >
+            <div class="text-2xl font-bold text-[#0056d2]">Serteccomp</div>
+            <button id="menu-toggle" class="relative w-8 h-8 cursor-pointer">
+                <!-- Ícono hamburguesa -->
+                <img
+                    id="menu-icon"
+                    src="./assets/menu.svg"
+                    alt="Menú"
+                    class="w-8 h-8"
+                />
+            </button>
+        </header>
+
+        <!-- Menú desplegable -->
+        <div
+            id="mobile-menu"
+            class="absolute hidden inset-0 z-40 top-16 md:top-24 flex justify-center h-fit"
+        >
+            <div class="bg-white flex flex-col w-[70%] text-center">
+                <a
+                    href="#contacto"
+                    class="hover:bg-[#0056d2] hover:text-white px-6 py-4 shadow-lg"
+                    >Contacto</a
+                >
+                <a
+                    href="#categorias"
+                    class="hover:bg-[#0056d2] hover:text-white px-6 py-4 shadow-lg"
+                    >Categorías</a
+                >
+                <a
+                    href="#nosotros"
+                    class="hover:bg-[#0056d2] hover:text-white px-6 py-4 shadow-lg"
+                    >Nosotros</a
+                >
+                <a
+                    href="#servicios"
+                    class="hover:bg-[#0056d2] hover:text-white px-6 py-4"
+                    >Otros Servicios</a
+                >
+            </div>
+        </div>
+
+        <!-- Banner -->
+        <main
+            style="
+                background-image: url(assets/banner.jpg);
+                background-size: cover;
+            "
+            class="text-white"
+            id="contacto"
+        >
+            <!-- Navegacion -->
+            <header
+                class="hidden lg:block lg:bg-black/20 lg:h-full lg:w-full px-8 py-8 xl:px-16 2xl:px-64"
+            >
+                <div
+                    class="bg-white px-8 py-8 rounded-full flex justify-between items-center"
+                >
+                    <div class="text-2xl font-bold text-[#0056d2]">
+                        Serteccomp
+                    </div>
+                    <div class="flex gap-x-4 text-black">
+                        <a
+                            href="#contacto"
+                            class="hover:bg-[#0056d2] hover:text-white px-4 py-2 rounded-full"
+                            >Contacto</a
+                        >
+                        <a
+                            href="#categorias"
+                            class="hover:bg-[#0056d2] hover:text-white px-4 py-2 rounded-full"
+                            >Categorías</a
+                        >
+                        <a
+                            href="#nosotros"
+                            class="hover:bg-[#0056d2] hover:text-white px-4 py-2 rounded-full"
+                            >Nosotros</a
+                        >
+                        <a
+                            href="#servicios"
+                            class="hover:bg-[#0056d2] hover:text-white px-4 py-2 rounded-full"
+                            >Otros Servicios</a
+                        >
+                    </div>
+                </div>
+            </header>
+            <div>
+                <div
+                    class="bg-black/20 xl:py-8 2xl:px-64 h-full w-full md:py-40 grid grid-cols-1 lg:grid-cols-2 2xl:gap-32"
+                >
+                    <div class="flex flex-col justify-center">
+                        <h2
+                            class="pt-40 px-4 md:px-8 xl:px-16 2xl:px-0 md:pt-0 text-3xl font-bold"
+                        >
+                            Serteccomp
+                        </h2>
+                        <h1
+                            class="px-4 md:px-8 xl:px-16 2xl:px-0 py-4 text-5xl font-bold"
+                        >
+                            Seguridad que puedes ver, confianza que puedes
+                            sentir
+                        </h1>
+                        <p class="px-4 py-4 md:px-8 xl:px-16 2xl:px-0">
+                            Somos especialistas en instalación y mantenimiento
+                            de cámaras de seguridad para hogares, negocios y
+                            empresas. Nuestro compromiso es brindarte
+                            tranquilidad, vigilancia constante y soporte
+                            profesional, con sistemas de videovigilancia
+                            modernos y adaptados a tus necesidades.
+                        </p>
+                        <div class="py-8 px-4 md:px-8 xl:px-16 2xl:px-0 w-fit">
+                            <a
+                                href="https://wa.me/51970359604?text=Hola%2C%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20su%20servicio%2C%20gracias"
+                                class="py-4 px-8 bg-[#0056d2] rounded-3xl border-b-1 flex justify-center items-center gap-4 hover:bg-white hover:text-[#0056d2]"
+                                target="_blank"
+                            >
+                                Contáctanos
+                                <img
+                                    src="/assets/wa.svg"
+                                    alt="Logo de Whatsapp"
+                                    class="w-6"
+                                />
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="py-20 px-4 md:px-8 md:py-40 xl:px-16 2xl:px-0">
+                        <!-- Contenedor del carrusel -->
+                        <div
+                            class="relative w-full max-w-3xl overflow-hidden rounded-2xl shadow-lg"
+                        >
+                            <!-- Slides -->
+                            <div
+                                id="carousel"
+                                class="flex transition-transform duration-700 ease-in-out"
+                            >
+                                <img
+                                    src="https://picsum.photos/id/1015/800/400"
+                                    class="w-full flex-shrink-0"
+                                    alt="Imagen 1"
+                                />
+                                <img
+                                    src="https://picsum.photos/id/1016/800/400"
+                                    class="w-full flex-shrink-0"
+                                    alt="Imagen 2"
+                                />
+                                <img
+                                    src="https://picsum.photos/id/1018/800/400"
+                                    class="w-full flex-shrink-0"
+                                    alt="Imagen 3"
+                                />
+                                <img
+                                    src="https://picsum.photos/id/1020/800/400"
+                                    class="w-full flex-shrink-0"
+                                    alt="Imagen 4"
+                                />
+                                <img
+                                    src="https://picsum.photos/id/1024/800/400"
+                                    class="w-full flex-shrink-0"
+                                    alt="Imagen 5"
+                                />
+                            </div>
+
+                            <!-- Botones de navegación -->
+                            <div
+                                class="absolute bottom-1 left-1/2 transform -translate-x-1/2 flex gap-4"
+                            >
+                                <button
+                                    id="prev"
+                                    class="cursor-pointer px-4 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700"
+                                >
+                                    ⟨
+                                </button>
+                                <button
+                                    id="next"
+                                    class="cursor-pointer px-4 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700"
+                                >
+                                    ⟩
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Categorias -->
+        <div
+            class="bg-gray-800 text-white px-4 md:px-8 xl:px-16 2xl:px-64 py-32 flex flex-col items-center justify-center"
+            id="categorias"
+        >
+            <div class="border-b-[#0056d2] border-b-2 w-30"></div>
+            <h2 class="text-3xl font-bold pt-8 text-center">
+                Busque A Través De Nuestras
+                <span class="text-[#0056d2]">Categorías</span> De Sistemas De
+                Seguridad Aquí.
+            </h2>
+
+            <!-- Tarjetas -->
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8 my-20"
+            >
+                <div
+                    class="card-3d flex flex-col items-center justify-center gap-2 bg-gray-700 px-32 lg:px-16 py-8 rounded-xl border-gray-600 border-2 w-full transition-transform duration-500"
+                >
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img src="/assets/categoria01.svg" alt="Cableado" />
+                    </div>
+                    <h2 class="text-xl font-bold">Cableado</h2>
+                </div>
+
+                <div
+                    class="card-3d flex flex-col items-center justify-center gap-2 bg-gray-700 px-32 lg:px-16 py-8 rounded-xl border-gray-600 border-2 w-full transition-transform duration-500"
+                >
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img src="/assets/categoria02.svg" alt="Inalámbrico" />
+                    </div>
+                    <h2 class="text-xl font-bold">Inalámbrico</h2>
+                </div>
+
+                <div
+                    class="card-3d flex flex-col items-center justify-center gap-2 bg-gray-700 px-32 lg:px-16 py-8 rounded-xl border-gray-600 border-2 w-full transition-transform duration-500"
+                >
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img src="/assets/categoria03.svg" alt="Alarmas" />
+                    </div>
+                    <h2 class="text-xl font-bold">Alarmas</h2>
+                </div>
+
+                <div
+                    class="card-3d flex flex-col items-center justify-center gap-2 bg-gray-700 px-32 lg:px-16 py-8 rounded-xl border-gray-600 border-2 w-full transition-transform duration-500"
+                >
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img
+                            src="/assets/mantenimiento.svg"
+                            alt="Mantenimiento"
+                        />
+                    </div>
+                    <h2 class="text-xl font-bold">Mantenimiento</h2>
+                </div>
+
+                <div
+                    class="card-3d flex flex-col items-center justify-center gap-2 bg-gray-700 px-32 lg:px-16 py-8 rounded-xl border-gray-600 border-2 w-full transition-transform duration-500"
+                >
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img src="/assets/domotica.svg" alt="Domótica" />
+                    </div>
+                    <h2 class="text-xl font-bold">Domótica</h2>
+                </div>
+
+                <div
+                    class="card-3d flex flex-col items-center justify-center gap-2 bg-gray-700 px-32 lg:px-16 py-8 rounded-xl border-gray-600 border-2 w-full transition-transform duration-500"
+                >
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img src="/assets/categoria06.svg" alt="Otros" />
+                    </div>
+                    <h2 class="text-xl font-bold">Otros</h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nosotros -->
+        <div
+            class="bg-[#0056d2] text-white px-4 md:px-8 xl:px-16 2xl:px-64 py-32 flex flex-col items-center justify-center"
+            id="nosotros"
+        >
+            <div class="border-b-white border-b-2 w-30"></div>
+            <h2 class="text-3xl font-bold pt-8 text-center">
+                Conozca Un Poco Más Sobre Nosotros.
+            </h2>
+
+            <!-- Tarjetas -->
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 my-20"
+            >
+                <div class="flex flex-col items-center justify-center gap-4">
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img src="/assets/seguridad.svg" alt="Seguridad" />
+                    </div>
+                    <h2 class="text-xl font-bold">Seguridad Garantizada</h2>
+                    <p class="text-center">
+                        Trabajamos con equipos de alta calidad y técnicas
+                        profesionales para asegurar la protección de tu hogar o
+                        negocio en todo momento.
+                    </p>
+                </div>
+
+                <div class="flex flex-col items-center justify-center gap-4">
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img src="/assets/instalacion.svg" alt="Seguridad" />
+                    </div>
+                    <h2 class="text-xl font-bold">
+                        Instalación Rápida Y Eficiente
+                    </h2>
+                    <p class="text-center">
+                        Nuestro equipo especializado realiza instalaciones
+                        ágiles, ordenadas y con garantía, adaptándose a las
+                        necesidades de cada cliente.
+                    </p>
+                </div>
+
+                <div class="flex flex-col items-center justify-center gap-4">
+                    <div class="bg-white rounded-full p-2 w-14">
+                        <img src="/assets/soporte.svg" alt="Seguridad" />
+                    </div>
+                    <h2 class="text-xl font-bold">Soporte Y Confianza</h2>
+                    <p class="text-center">
+                        Ofrecemos mantenimiento preventivo y correctivo, además
+                        de asesoría personalizada, porque tu seguridad merece
+                        atención constante.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Otros Servicios -->
+        <div
+            class="bg-gray-800 text-white px-4 md:px-8 xl:px-16 2xl:px-64 py-32 flex flex-col items-center justify-center"
+            id="servicios"
+        >
+            <div class="border-b-[#0056d2] border-b-2 w-30"></div>
+            <h2 class="text-3xl font-bold pt-8 text-center">
+                Otros
+                <span class="text-[#0056d2]">Servicios</span> Que Ofrecemos.
+            </h2>
+
+            <!-- Tarjetas Servicios -->
+            <div class="grid grild-cols-1 md:grid-cols-2 py-10">
+                <div
+                    class="bg-gray-700 border-2 border-gray-600 w-full p-4 rounded-xl flex flex-col gap-4"
+                >
+                    <div>
+                        <img
+                            src="./assets/desarrollo web.jpg"
+                            alt="Desarrollo Web"
+                            class="rounded-lg"
+                        />
+                    </div>
+                    <h3>Desarrollo De Sitios Web</h3>
+                    <div class="flex flex-col">
+                        <span> Desarrollador </span>
+                        <span class="text-[#0056d2] font-bold"
+                            >Jean Lozano</span
+                        >
+                    </div>
+                    <hr class="border-gray-600" />
+                    <p>
+                        Especialista en desarrollo de sitios web modernos,
+                        rápidos y personalizados. Creamos páginas atractivas,
+                        funcionales y optimizadas para buscadores, ayudando a
+                        negocios y emprendedores a destacar en internet y atraer
+                        más clientes.
+                    </p>
+                    <hr class="border-gray-600" />
+                    <div class="flex justify-between">
+                        <div>
+                            <span>Portafólio:</span>
+                        </div>
+
+                        <div>
+                            <a
+                                href="https://jean-lozano.netlify.app/"
+                                target="_blank"
+                                class="hover:text-[#0056d2] hover:font-bold"
+                                >Jean Lozano | Portafólio</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+         <footer class="bg-[#0056d2] text-white p-8">
+            <div>
+                <p class="text-center">© Todos los derechos reservados a Serteccomp | Desarrollado por <a href="https://jean-lozano.netlify.app/" target="_blank" class="hover:text-black">Jean Lozano</a></p>
+            </div>
+         </footer>
+
+        <!-- Botón Volver Arriba -->
+        <button
+            id="scrollTopBtn"
+            class="hidden fixed bottom-6 right-6 bg-black w-16 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition-all cursor-pointer"
+        >
+            ↑
+        </button>
+
+        <script src="/js/main.js"></script>
+    </body>
+</html>

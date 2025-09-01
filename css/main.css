@@ -1,0 +1,14 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.card-3d {
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-3d:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
